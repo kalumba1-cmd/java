@@ -1,15 +1,20 @@
 public  class EXERCICES {
 
     public static void main(String[] args) {
-        int somme = EXERCICES.addition(5, 4);
-        System.out.println(somme);
-
-
+    
+    
+        EXERCICES.decompter(5); 
+       
     }
-    public static int addition(final int entier1,final int  entier2){
-        return entier1+entier2;
+    public static  int decompter(final int valeur){
+        if(valeur<0){
+            return 0;
+              
+            
+        }
+        System.out.println(valeur);
+        return decompter(valeur-1);
     }
-
     
 }
 
