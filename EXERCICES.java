@@ -2,12 +2,16 @@ public  class EXERCICES {
 
     public static void main(String[] args) {
 
-        affichage("salut");
+        affichage();
 
     }
-    public static void affichage(final String valeur){
-        if (valeur.equals("soleil") ){
-            System.out.println("je suis à la plage");
+    public static void affichage(){
+        int chiffre=0;
+        while (chiffre<5) {
+            System.out.println(chiffre);
+            chiffre++;
+            
+        }
         }
     }
     
@@ -17,6 +21,6 @@ public  class EXERCICES {
     
     
     
-}
+
 
 
