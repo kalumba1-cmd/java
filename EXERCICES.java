@@ -2,11 +2,13 @@ public  class EXERCICES {
 
     public static void main(String[] args) {
 
-        affichage(" marry ");
+        affichage("salut");
 
     }
-    public static void affichage(String texte){
-        System.out.println("bonjour"+texte);
+    public static void affichage(final String valeur){
+        if (valeur.equals("soleil") ){
+            System.out.println("je suis à la plage");
+        }
     }
     
         
