@@ -1,11 +1,13 @@
-import java.util.Arrays;
-import java.util.List;
+
+import java.util.Scanner;
 
 public  class EXERCICES {
 
-    public static void Main(String[] args) {
-        
-    
+    public static void main(String[] args) {
+
+    Scanner sc =new Scanner(System.in);
+    String str=sc.nextLine();
+    System.out.println(str);
     
     
 
